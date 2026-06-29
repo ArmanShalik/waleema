@@ -1,0 +1,147 @@
+/* style.css */
+
+/* Base */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: "Inter", sans-serif;
+background: #f7f3ee;
+color: #2b2b2b;
+scroll-behavior: smooth;
+}
+
+/* HERO */
+.hero {
+height: 100vh;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+background: url("https://images.unsplash.com/photo-1523438885200-e635ba2c371e") center/cover no-repeat;
+}
+
+.overlay {
+position: absolute;
+inset: 0;
+background: rgba(0,0,0,0.55);
+}
+
+.content {
+position: relative;
+color: white;
+padding: 20px;
+}
+
+.arabic {
+font-size: 26px;
+margin-bottom: 20px;
+font-family: serif;
+}
+
+.title {
+font-size: 42px;
+letter-spacing: 2px;
+margin-bottom: 10px;
+}
+
+.subtitle {
+font-size: 16px;
+opacity: 0.85;
+}
+
+.names {
+margin-top: 25px;
+}
+
+.names h2 {
+font-size: 28px;
+margin: 5px 0;
+}
+
+.scroll-hint {
+margin-top: 40px;
+font-size: 12px;
+opacity: 0.7;
+}
+
+/* SECTIONS */
+.section {
+padding: 80px 20px;
+max-width: 900px;
+margin: auto;
+text-align: center;
+}
+
+.section-title {
+font-size: 28px;
+margin-bottom: 30px;
+}
+
+/* CARDS */
+.card, .message-card, .rsvp-card {
+background: white;
+padding: 25px;
+margin: 15px 0;
+border-radius: 12px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* MAP */
+.map-container {
+width: 100%;
+height: 350px;
+border-radius: 12px;
+overflow: hidden;
+}
+
+.map-container iframe {
+width: 100%;
+height: 100%;
+border: 0;
+}
+
+/* RSVP BUTTON */
+#rsvpBtn {
+display: inline-block;
+margin-top: 15px;
+padding: 12px 20px;
+background: #b89b5e;
+color: white;
+text-decoration: none;
+border-radius: 8px;
+transition: 0.3s;
+}
+
+#rsvpBtn:hover {
+background: #9c8248;
+}
+
+/* FOOTER */
+footer {
+text-align: center;
+padding: 30px;
+font-size: 12px;
+opacity: 0.6;
+}
+
+/* ANIMATIONS */
+.card, .message-card, .rsvp-card {
+animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
